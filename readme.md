@@ -122,7 +122,7 @@ Install _pyenv_ using home brew
 ```bash
 $ brew update
 $ brew install pyenv
-$ pyenv --versioon
+$ pyenv --version
 ```
 
 __Install and switch version__   
